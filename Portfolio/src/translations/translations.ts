@@ -24,6 +24,10 @@ import tbd1 from "../assets/projects/TBD-1.webp"
 import tbd2 from "../assets/projects/TBD-2.webp"
 import tbdLogo from "../assets/projects/TBD-logo.webp"
 import tbd4 from "../assets/projects/TBD-4.webp"
+import chaxLogo from "../assets/projects/chax-logo.webp"
+import chax1 from "../assets/projects/chax-1.webp"
+import chax2 from "../assets/projects/chax-2.webp"
+import chax3 from "../assets/projects/chax-3.webp"
 
 
 export type ProjectItem = {
@@ -456,6 +460,17 @@ export const translations = {
           demo: null,
           status: "finished",
           images: [tbdLogo, tbd1, tbd2, tbd4],
+        },
+        {
+          title: "Chax",
+          category: "Mensajería para equipos de trabajo",
+          description:
+            "**App web de mensajería para equipos**: espacios de trabajo con canales por tema, mensajes y roles (owner, admin y miembro). Incluye registro con confirmación por email, recuperación de contraseña, API REST con arquitectura en capas y tests automatizados. Proyecto final de curso.",
+          techs: ["React", "Vite", "Node.js", "Express", "MongoDB", "Vercel"],
+          github: "https://github.com/FranCalvoDev/chax",
+          demo: "https://chax-cxcw.vercel.app",
+          status: "finished",
+          images: [chaxLogo, chax1, chax2, chax3],
         },
       ] as ProjectItem[],
     },
@@ -1041,6 +1056,17 @@ export const translations = {
           demo: null,
           status: "finished",
           images: [tbdLogo, tbd1, tbd2, tbd4],
+        },
+        {
+          title: "Chax",
+          category: "Team messaging",
+          description:
+            "**Team messaging web app**: workspaces with topic-based channels, messages and roles (owner, admin and member). Includes email-confirmed sign-up, password recovery, a layered REST API and automated tests. Course capstone project.",
+          techs: ["React", "Vite", "Node.js", "Express", "MongoDB", "Vercel"],
+          github: "https://github.com/FranCalvoDev/chax",
+          demo: "https://chax-cxcw.vercel.app",
+          status: "finished",
+          images: [chaxLogo, chax1, chax2, chax3],
         },
       ] as ProjectItem[],
     },
