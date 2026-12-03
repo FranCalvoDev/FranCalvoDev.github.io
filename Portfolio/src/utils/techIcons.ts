@@ -2,7 +2,7 @@ import {
   siPython, siJavascript, siMysql, siHtml5, siCss, siJson, siReact, siVuedotjs,
   siAngular, siMongodb, siTypescript, siPhp, siNextdotjs, siNodedotjs, siTailwindcss,
   siPostgresql, siSqlite, siSupabase, siGit, siGithub, siGitlab, siDocker, siFigma, siNotion, siMiro, siPostman, siClaude, siGithubcopilot, siOpencode, siLaravel, siLaragon,
-  siVite, siCapacitor, siAndroid, siVitest,
+  siVite, siCapacitor, siAndroid, siVitest, siExpress, siVercel,
 } from "simple-icons"
 
 // Mapa de íconos de tecnologías, separado de TechIcon.tsx para que ese archivo solo
@@ -75,6 +75,8 @@ const icons: Record<string, Icon> = {
   capacitor: mk(siCapacitor),
   android: mk(siAndroid),
   vitest: mk(siVitest),
+  express: mk(siExpress),
+  vercel: mk(siVercel),
 }
 
 // Object.hasOwn evita devolver propiedades heredadas (p. ej. "constructor") como si fueran íconos
